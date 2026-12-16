@@ -12,7 +12,7 @@ permalink: /team/
   </div>
 </div>
 
-## Founders & Board of Directors
+## Founders
 
 <div class="team-grid">
   <div class="team-card">
@@ -33,6 +33,13 @@ permalink: /team/
     <span class="team-role">Co-Founder</span>
     <p>Global Head — Chemistry Synthesis Solutions<br>Merck, Boston, USA</p>
   </div>
+</div>
+
+---
+
+## Board of Director
+
+<div class="team-grid">
   <div class="team-card">
     <div class="team-photo" style="display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,var(--navy),#2e4a8e); color:#fff; font-size:2rem; font-weight:700; letter-spacing:1px;">SK</div>
     <h3>Mr. Suresh Kumar</h3>
