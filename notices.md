@@ -23,7 +23,7 @@ Stay informed with the latest news, upcoming events, and important announcements
     <span class="notice-tag">Job Opportunity</span>
   </div>
   <h3>Faculty Recruitment Notice from Busan University of Foreign Studies</h3>
-  <p>See the original BUFS announcement for job details and application instructions. <a href="{{ '/notices/bufs-recruitment-notice-423/' | relative_url }}">View Details &gt;&gt;&gt;</a></p>
+  <p>See the original BUFS announcement for job details and application instructions. <a href="https://www.bufs.ac.kr/bbs/board.php?bo_table=notice_rec&amp;wr_id=423">View Details &gt;&gt;&gt;</a></p>
 </div>
 
 <div class="notice-card urgent">
