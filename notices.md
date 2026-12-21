@@ -18,6 +18,14 @@ Stay informed with the latest news, upcoming events, and important announcements
 
 ## Latest Announcements
 
+<div class="notice-card">
+  <div class="notice-meta">
+    <span class="notice-tag">Job Opportunity</span>
+  </div>
+  <h3>Faculty Recruitment Notice from Busan University of Foreign Studies</h3>
+  <p>See the original BUFS announcement for job details and application instructions. <a href="{{ '/notices/bufs-recruitment-notice-423/' | relative_url }}">View Details &gt;&gt;&gt;</a></p>
+</div>
+
 <div class="notice-card urgent">
   <div class="notice-meta">
     <span class="notice-tag">Part-Time IT Opportunity</span>
